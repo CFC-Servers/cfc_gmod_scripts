@@ -1,5 +1,5 @@
 -- Interfaces with: https://github.com/CFC-Servers/cfc_remove_tabs
-local enabled = GmodScripts.MakeToggle( "rank_restrict_removetabs", "Disable CFC_RemoveTabs functionality for specific ranks" )
+local enabled = GmodScripts.MakeToggle( "rank_restrict_removetabs", "Disable CFC_RemoveTabs functionality for specific ranks", true )
 
 if CLIENT then
     local hookRanks = {

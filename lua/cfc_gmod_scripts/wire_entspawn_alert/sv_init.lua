@@ -7,7 +7,7 @@ hook.Add( "PreGamemodeLoaded", "CFC_GmodScripts_LoadWireSpawnStub", function()
         if IsValid( ply ) then
             logger( string.format( "%s<%s> spawned sent %s", ply:Nick(), ply:SteamID(), entClass ) )
         else
-            logger( string.format( "SENT was spawned without a valid owner:", entClass ) )
+            logger( string.format( "SENT was spawned without a valid owner: %s", entClass ) )
         end
     end
 
@@ -24,7 +24,7 @@ hook.Add( "PreGamemodeLoaded", "CFC_GmodScripts_LoadWireSpawnStub", function()
                 local entClass = result:GetClass()
                 log( ply, entClass )
             else
-                print( ply, "unknown", result )
+                logger( string.format( "%s spawned unknown result: %s", tostring( ply ), tostring( result ) ) )
             end
 
             return result

@@ -33,7 +33,6 @@ local function logModuleLoad( name )
     GmodScripts.Log( "Loading: ", name )
 end
 
--- ChatGPT says this is the best way to do this
 local function realmInclude( path, isCL, isSV, isSH )
     if SERVER and ( isCL or isSH ) then
         AddCSLuaFile( path )

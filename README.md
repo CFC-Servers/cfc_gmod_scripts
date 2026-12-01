@@ -48,9 +48,6 @@ Prevents players from spam rejoining the server to spam chat messages.
 - **Client**
 Fixes on-tick `hudScaler` error spam with the [CW 2.0 Melee Base](https://steamcommunity.com/workshop/filedetails/?id=707343339)
 
-### Config
-- `cfc_gmodscripts_anti_joinspam` (`1/0`)
-
 <br>
 
 
@@ -232,7 +229,7 @@ Prints ULX-like logs when a player spawns a Wiremod entity (either with the tool
 
 
 ### Config
-- `cfc_gmodscripts_wire_entspawn_alert`
+- `cfc_gmodscripts_wire_sent_spawn_alert`
 
 <br>
 

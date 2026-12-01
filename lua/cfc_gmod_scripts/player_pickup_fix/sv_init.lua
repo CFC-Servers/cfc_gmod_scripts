@@ -3,7 +3,6 @@ local enabled = GmodScripts.MakeToggle( "player_pickup_fix", "Fix player_pickup 
 local function validatePlayerPickup( e )
     if not e:IsValid() then return end
 
-    -- If it's holding an invalid Entity, it shouldn't exist
     local movePeer = e:GetInternalVariable( "m_hMovePeer" )
     if not IsValid( movePeer ) then return end
 
@@ -15,13 +14,13 @@ local function validatePlayerPickup( e )
 
     -- Owner-less player_pickups are invalid
     local owner = e:GetOwner()
-    if not owner and owner:IsValid() then
+    if not IsValid( owner ) then
         e:Remove()
         return
     end
 end
 
-hook.Add( "OnEntityCreated", "test", function( e )
+hook.Add( "OnEntityCreated", "CFC_GmodScripts_PlayerPickupFix", function( e )
     if not enabled:GetBool() then return end
 
     if e:GetClass() ~= "player_pickup" then return end
