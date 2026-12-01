@@ -70,7 +70,6 @@ hook.Add( "PreGamemodeLoaded", "CFC_GmodScripts_LoadWireSpawnStub", function()
     end
 
     -- Overwrite specific dupe functions that use local functions
-    dupeClasses.sent_deployableballoons.Func = wrapper( dupeClasses.sent_deployableballoons.Func )
     dupeClasses.gmod_wire_egp.Func = wrapper( dupeClasses.gmod_wire_egp.Func )
     dupeClasses.gmod_wire_egp_hud.Func = wrapper( dupeClasses.gmod_wire_egp_hud.Func )
     dupeClasses.gmod_wire_egp_emitter.Func = wrapper( dupeClasses.gmod_wire_egp_emitter.Func )
