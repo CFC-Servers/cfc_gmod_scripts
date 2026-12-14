@@ -24,8 +24,6 @@ local cvar = CreateClientConVar(
 )
 
 hook.Add( "HUDDrawTargetID", "SimpleArmorDisplay", function()
-    if not cvar:GetBool() then return end
-
     return false
 end )
 
